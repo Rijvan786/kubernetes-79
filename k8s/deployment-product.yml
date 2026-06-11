@@ -1,8 +1,8 @@
 apiVersion: apps/v1
 kind: Deployment
-metadata:
-  name: product-deployment
-spec:
+metadata:                             # 1st name or version
+  name: product-deployment      
+spec:                                # replicas 
   replicas: 3
   selector:
     matchLabels:
@@ -11,7 +11,7 @@ spec:
     metadata:
       labels:
         app: product
-    spec:
+    spec:                         # container and cpu 
       containers:
       - name: product-container
         image: product_server:latest

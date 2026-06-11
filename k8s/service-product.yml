@@ -1,12 +1,12 @@
   kind: Service
   apiVersion: v1
   metadata:
-    name: product-service
+    name: product-service  # servicename  main  ***match deployment service name 
   spec:
     selector:
       app: product
     type: ClusterIP
     ports:
-    - name: product-service-port
+    - name: product-service-port   #any name 
       port: 80
       targetPort: 8080

@@ -1,8 +1,8 @@
 apiVersion: apps/v1
-kind: Deployment
+kind: Deployment            #1 Name or version
 metadata:
     name: express-deployment
-spec:
+spec:                              #2 replica (spec i) 
     replicas: 3
     selector:
       matchLabels:
@@ -11,7 +11,7 @@ spec:
       metadata:
         labels:
           app: express
-      spec:
+      spec:                              # 3 Container and memory (spec ii)
          containers:
          - name: express-container
            image: scale-kubernetes:latest

@@ -5,7 +5,7 @@ metadata:
   labels:
     app.kubernetes.io/name: express-ingress
 spec:
-  ingressClassName: nginx
+  ingressClassName: nginx   #1 nginx
   rules:
    - http:
         paths:
@@ -13,7 +13,7 @@ spec:
           path: "/"
           backend:
            service:
-            name: express-service
+            name: express-service           #2 same to service file
             port: 
              number: 80 
    - http:

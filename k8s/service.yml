@@ -1,12 +1,14 @@
 kind: Service
 apiVersion: v1
 metadata:
-  name: express-service
+  name: express-service       #1 It is same in ingress file
 spec:
   selector:
-    app:  express
+    app:  express 
   type: ClusterIP
   ports:
   - name:  http
     port:  80
-    targetPort:  3000
+    targetPort:  3000 
+
+

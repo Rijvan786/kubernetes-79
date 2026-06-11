@@ -1,0 +1,28 @@
+import express from "express"
+import morgan from "morgan"
+
+
+const app= express()
+
+app.use(morgan("dev"))
+app.use(express.json())
+
+
+app.get("/",(req,res)=>{
+     
+    let  sum =0
+
+    for (let i=0;i<100000000;i++){
+      
+        sum+=i
+
+    }
+    res.send(`The sum is calculation  is that ${sum}`)
+})
+
+
+
+app.listen(3000,()=>{
+    
+    console.log(`Server is running on 3000 Port`);
+})
